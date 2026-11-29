@@ -35,13 +35,13 @@ Documentation:
 |---|---|---|
 | Python 3.8 or newer | everything | python.org (Windows) or preinstalled on Ubuntu |
 | Wireshark | viewing captures | wireshark.org, or `sudo apt install wireshark` |
-| Ubuntu (VM is fine) with `iproute2` | Part 2 only: namespaces and `tc netem` | `sudo apt install iproute2` |
+| Ubuntu (VM used) with `iproute2` | Part 2 only: namespaces and `tc netem` | `sudo apt install iproute2` |
 | `sch_netem` kernel module | delay and loss | `sudo modprobe sch_netem`, or `sudo apt install linux-modules-extra-$(uname -r)` |
 | matplotlib (optional) | graphs | `pip install matplotlib` or `sudo apt install python3-matplotlib` |
 
 No third-party Python packages are needed to run the router, the tools or the experiments.
 
-## Part 1: run on one machine (Windows, macOS or Linux)
+## Part 1: run on one machine (Windows or Linux)
 
 Everything runs on `127.0.0.1`. On Windows use `python`; on Linux and macOS use `python3`.
 
