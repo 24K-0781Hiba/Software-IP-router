@@ -12,7 +12,6 @@ environment. Model configured for the session: `claude-sonnet-5-5`.
 
 - **Code.** Wrote the first versions of the project source: IPv4/ICMP packet handling and checksum (`ipv4.py`), the binary-trie and linear LPM (`lpm.py`), the router process (`router.py`), the pcap writer (`pcap.py`), ping, traceroute and the checksum injector (`host.py`), the load generator (`pktgen.py`), the config generator, the lookup benchmark and the analysis script.
 - **Experiment tooling.** Wrote the namespace and `tc netem` scripts (`ns_setup.sh`, `ns_run.sh`) and the experiment runner (`run_experiments.sh`).
-- **Testing in its own environment.** Ran the chain on localhost and checked ping, traceroute, Destination Unreachable, bad-checksum drop, the lookup benchmark, the packet generator and the table filler. It could **not** test the namespace and `tc netem` scripts, which the team ran themselves on Ubuntu.
 - **Guidance.** Explained setup steps (Python, Wireshark, VirtualBox Ubuntu, namespaces), what to screenshot, how to read results (for example the expected RTT of about 12 × the per-link delay and the expected ping success of (1 - p)^12) and how to troubleshoot problems the team hit.
 - **Documentation.** Drafted `ARCHITECTURE.md`, `README.md` and this disclosure.
 
