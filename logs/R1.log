@@ -1,0 +1,5 @@
+[R1] running: west=192.168.1.1, east=10.0.12.1
+[R1] 192.168.1.10->192.168.2.10 ttl 64->63 via east
+[R1] 192.168.2.10->192.168.1.10 ttl 60->59 via west
+[R1] bad checksum from 192.168.1.10 -> dropped
+[R1] stats: {'rx': 3, 'forwarded': 2, 'bad_checksum': 1, 'malformed': 0, 'ttl_expired': 0, 'no_route': 0, 'local': 0}

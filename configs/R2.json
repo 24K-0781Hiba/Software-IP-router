@@ -1,0 +1,47 @@
+{
+  "name": "R2",
+  "interfaces": [
+    {
+      "name": "west",
+      "ip": "10.0.12.2",
+      "listen": 5201,
+      "peer": 5102,
+      "bind_ip": "172.16.2.2",
+      "peer_ip": "172.16.2.1"
+    },
+    {
+      "name": "east",
+      "ip": "10.0.23.1",
+      "listen": 5202,
+      "peer": 5301,
+      "bind_ip": "172.16.3.1",
+      "peer_ip": "172.16.3.2"
+    }
+  ],
+  "routes": [
+    {
+      "prefix": "192.168.1.0/24",
+      "iface": "west"
+    },
+    {
+      "prefix": "10.0.12.0/30",
+      "iface": "west"
+    },
+    {
+      "prefix": "10.0.23.0/30",
+      "iface": "east"
+    },
+    {
+      "prefix": "10.0.34.0/30",
+      "iface": "east"
+    },
+    {
+      "prefix": "10.0.45.0/30",
+      "iface": "east"
+    },
+    {
+      "prefix": "192.168.2.0/24",
+      "iface": "east"
+    }
+  ]
+}

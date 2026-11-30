@@ -1,0 +1,4 @@
+[R3] running: west=10.0.23.2, east=10.0.34.1
+[R3] 192.168.1.10->192.168.2.10 ttl 62->61 via east
+[R3] 192.168.2.10->192.168.1.10 ttl 62->61 via west
+[R3] stats: {'rx': 2, 'forwarded': 2, 'bad_checksum': 0, 'malformed': 0, 'ttl_expired': 0, 'no_route': 0, 'local': 0}

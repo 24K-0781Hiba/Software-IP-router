@@ -1,0 +1,3 @@
+sink ready
+received 10000 packets in 5.00 s = 2001 pps
+red

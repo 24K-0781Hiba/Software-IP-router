@@ -1,0 +1,33 @@
+PING 192.168.2.10 from 192.168.1.10
+seq=0: Request timed out
+seq=1: Request timed out
+Reply from 192.168.2.10: seq=2 ttl=59 time=8.14 ms
+seq=3: Request timed out
+Reply from 192.168.2.10: seq=4 ttl=59 time=8.15 ms
+Reply from 192.168.2.10: seq=5 ttl=59 time=8.60 ms
+Reply from 192.168.2.10: seq=6 ttl=59 time=3.33 ms
+seq=7: Request timed out
+Reply from 192.168.2.10: seq=8 ttl=59 time=4.89 ms
+Reply from 192.168.2.10: seq=9 ttl=59 time=5.10 ms
+Reply from 192.168.2.10: seq=10 ttl=59 time=12.41 ms
+Reply from 192.168.2.10: seq=11 ttl=59 time=3.02 ms
+Reply from 192.168.2.10: seq=12 ttl=59 time=2.56 ms
+Reply from 192.168.2.10: seq=13 ttl=59 time=7.87 ms
+Reply from 192.168.2.10: seq=14 ttl=59 time=6.08 ms
+Reply from 192.168.2.10: seq=15 ttl=59 time=2.48 ms
+Reply from 192.168.2.10: seq=16 ttl=59 time=5.10 ms
+Reply from 192.168.2.10: seq=17 ttl=59 time=8.69 ms
+seq=18: Request timed out
+seq=19: Request timed out
+Reply from 192.168.2.10: seq=20 ttl=59 time=11.90 ms
+Reply from 192.168.2.10: seq=21 ttl=59 time=8.19 ms
+Reply from 192.168.2.10: seq=22 ttl=59 time=5.79 ms
+Reply from 192.168.2.10: seq=23 ttl=59 time=5.64 ms
+Reply from 192.168.2.10: seq=24 ttl=59 time=7.74 ms
+seq=25: Request timed out
+Reply from 192.168.2.10: seq=26 ttl=59 time=5.64 ms
+seq=27: Request timed out
+seq=28: Request timed out
+seq=29: Request timed out
+--- 192.168.2.10: 30 sent, 20 received, 33% loss
+rtt min/avg/max = 2.48/6.57/12.41 ms

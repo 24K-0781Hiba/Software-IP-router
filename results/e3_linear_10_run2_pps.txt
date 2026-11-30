@@ -1,0 +1,3 @@
+sink ready
+received 0 packets, rate = 0 pps
+09366 pps offered

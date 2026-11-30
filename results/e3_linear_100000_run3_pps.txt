@@ -1,0 +1,3 @@
+sink ready
+received 718 packets in 9.18 s = 78 pps
+s offered

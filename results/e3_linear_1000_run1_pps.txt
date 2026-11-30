@@ -1,0 +1,3 @@
+sink ready
+received 5145 packets in 5.07 s = 1014 pps
+ffered

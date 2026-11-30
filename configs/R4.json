@@ -1,0 +1,47 @@
+{
+  "name": "R4",
+  "interfaces": [
+    {
+      "name": "west",
+      "ip": "10.0.34.2",
+      "listen": 5401,
+      "peer": 5302,
+      "bind_ip": "172.16.4.2",
+      "peer_ip": "172.16.4.1"
+    },
+    {
+      "name": "east",
+      "ip": "10.0.45.1",
+      "listen": 5402,
+      "peer": 5501,
+      "bind_ip": "172.16.5.1",
+      "peer_ip": "172.16.5.2"
+    }
+  ],
+  "routes": [
+    {
+      "prefix": "192.168.1.0/24",
+      "iface": "west"
+    },
+    {
+      "prefix": "10.0.12.0/30",
+      "iface": "west"
+    },
+    {
+      "prefix": "10.0.23.0/30",
+      "iface": "west"
+    },
+    {
+      "prefix": "10.0.34.0/30",
+      "iface": "west"
+    },
+    {
+      "prefix": "10.0.45.0/30",
+      "iface": "east"
+    },
+    {
+      "prefix": "192.168.2.0/24",
+      "iface": "east"
+    }
+  ]
+}
